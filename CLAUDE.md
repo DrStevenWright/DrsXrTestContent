@@ -8,5 +8,5 @@ DrsXrTestContent is a content-only UE 5.8 plugin holding DrsXrFramework's test a
 - **Source files are never committed.** They live in a `DrsAssets` folder next to the host project (or where `DRS_ASSETS` points). `.gitignore` excludes the common source formats.
 - **Engine content is referenced, never copied.**
 - **Asset names** use Epic's recommended prefixes (`SM_`, `M_`, `MI_`, `T_` and so on).
-- **Quest 3 and later standalone:** 1-2K textures, LODs, no Nanite, mostly baked lighting, shared master materials with instances.
+- **Quest 3 and later standalone:** 1-2K textures, LODs on meshes of 2,000 triangles or more, no Nanite, mostly baked lighting, shared master materials with instances.
 - **Dependencies:** the `.uplugin` lists only plugins its assets need. Editing tools are enabled by the host project. DrsXrFramework must never depend on this plugin.
