@@ -1,0 +1,46 @@
+# Unreal build output
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+
+# Source files stay in the local DrsAssets folder; only imported .uasset and .umap files are committed
+*.fbx
+*.obj
+*.gltf
+*.glb
+*.blend
+*.blend1
+*.wav
+*.mp3
+*.ogg
+*.exr
+*.hdr
+*.tga
+*.tif
+*.tiff
+*.psd
+*.jpg
+*.jpeg
+*.png
+!Resources/*.png
+
+# IDE files
+.vs/
+.vscode/
+.idea/
+*.sln
+*.slnx
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.user
+
+# Claude Code per-user settings
+.claude/settings.local.json
+
+# OS files
+.DS_Store
+Thumbs.db

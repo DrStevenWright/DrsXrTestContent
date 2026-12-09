@@ -1,0 +1,27 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "0.1.0",
+	"FriendlyName": "DRS XR Test Content",
+	"Description": "Test and showroom maps for DrsXrFramework, with the assets they use.",
+	"Category": "DRS",
+	"CreatedBy": "Steven Wright",
+	"CreatedByURL": "https://github.com/DrStevenWright/DrsXrTestContent",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"CanContainContent": true,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": true,
+	"Installed": false,
+	"Plugins": [
+		{
+			"Name": "DrsCore",
+			"Enabled": true
+		},
+		{
+			"Name": "Text3D",
+			"Enabled": true
+		}
+	]
+}
