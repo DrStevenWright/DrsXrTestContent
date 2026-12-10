@@ -11,8 +11,10 @@ DrsXrTestContent is a content-only UE 5.8 plugin holding DrsXrFramework's test a
 - **Layout:**
   - `Materials/` holds the masters, and one folder per shared material, named for the surface (`Materials/WoodFineBrown/` holds `MI_WoodFineBrown` and its `T_WoodFineBrown_D`, `_N` and `_ARM`). A shared material tiles, so any prop can use it.
   - `Props/<Object>/` holds the object's mesh, plus any material and textures made for that object's own UVs, named for the object (`MI_WoodenTable`).
+  - `Skies/<Sky>/` holds a sky's cube texture and its instance of the unlit `M_Sky` master (`Skies/CountrysideDay/` holds `T_CountrysideDay_Cube` and `MI_CountrysideDay`).
   - Material slots name the object's parts (`Top`, `Frame`), not materials.
 - **Tiling:** generated meshes have 1 UV unit per metre. `M_Prop`'s `TileSize` parameter is the real-world size of one texture tile in metres, set on each shared instance from the size its source publishes. Object-bound instances leave it at 1.
 - **Tint:** `M_Prop`'s `Tint` multiplies the base colour and defaults to white, which changes nothing. Set it on an instance to darken or shift a material.
 - **Quest 3 and later standalone:** 1-2K textures, LODs on meshes of 2,000 triangles or more, no Nanite, mostly baked lighting, shared master materials with instances.
+- **New maps:** start a test or showroom map from File > New Level > Showroom (Closed) or Showroom (Open), which the host's `DefaultEngine.ini` lists (after an editor restart). Each copy swaps the table layout and adjusts PlayerStart.
 - **Dependencies:** the `.uplugin` lists only plugins its assets need. Editing tools are enabled by the host project. DrsXrFramework must never depend on this plugin.
