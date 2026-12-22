@@ -18,3 +18,7 @@ Third-party assets in this plugin, one row per source asset. Assets made for thi
 | `Props/Plants/PottedPlant04`: `SM_PottedPlant04`, `T_PottedPlant04Bark_D`, `_N`, `_ARM`, `T_PottedPlant04Leaves_D`, `_N`, `_ARM`, `_O` | [Poly Haven: Pachira Aquatica 01](https://polyhaven.com/a/pachira_aquatica_01) | Rob Tuytel, Rico Cilliers | CC0 | 2026-12-11 | None needed |
 | `Materials/SoilDark`: `T_SoilDark_D`, `_N`, `_ARM` | [Poly Haven: Farm Soil](https://polyhaven.com/a/farm_soil) | Amal Kumar | CC0 | 2026-12-11 | None needed |
 | `Props/Decor/Artwork`: `T_HeadsetPortrait_D` | Supplied by the project owner; origin unknown | Unknown | Public domain | 2026-12-11 | None needed |
+| `Materials/RubberBlack`: `T_RubberBlack_D`, `_N`, `_ARM` | [ambientCG: Rubber 004](https://ambientcg.com/a/Rubber004) | ambientCG | CC0 | 2026-12-16 | None needed |
+| `Materials/TerracottaGlazed`: `T_TerracottaGlazed_D`, `_N`, `_ARM` | [ambientCG: Glazed Terracotta 001](https://ambientcg.com/a/GlazedTerracotta001) | ambientCG | CC0 | 2026-12-16 | None needed |
+| `Materials/MarbleWhite`: `T_MarbleWhite_D`, `_N`, `_ARM` | [ambientCG: Marble 012](https://ambientcg.com/a/Marble012) | ambientCG | CC0 | 2026-12-16 | None needed |
+| `Materials/BrassWorn`: `T_BrassWorn_D`, `_N`, `_ARM` | [ambientCG: Metal 048 B](https://ambientcg.com/a/Metal048B) | ambientCG | CC0 | 2026-12-16 | None needed |
