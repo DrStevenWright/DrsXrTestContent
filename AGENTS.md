@@ -1,4 +1,4 @@
-# CLAUDE.md
+# AGENTS.md
 
 DrsXrTestContent is a content-only UE 5.8 plugin holding DrsXrFramework's test and showroom maps and their assets. Host projects include it as a submodule at `Plugins/DrsXrTestContent`; it is developed in DrsXrTestProject.
 
@@ -7,7 +7,7 @@ DrsXrTestContent is a content-only UE 5.8 plugin holding DrsXrFramework's test a
 - **Licences:** third-party assets are CC0 by preference, CC-BY only with a credit. Every third-party asset gets a row in [`Licences.md`](Licences.md) and source, author and licence metadata tags on the asset. Nothing whose licence forbids redistributing the asset itself, because this repository is public.
 - **Source files are never committed.** They live in a `DrsAssets` folder next to the host project (or where `DRS_ASSETS` points). `.gitignore` excludes the common source formats.
 - **Engine content is referenced, never copied.**
-- **Asset names** follow [`UnrealAssets.md`](../../Docs/Conventions/UnrealAssets.md) in DevConventions: Epic's prefixes (`SM_`, `M_`, `MI_`, `T_` and so on) and no `Drs` in the name, since the plugin's mount point already names its owner. Name new assets, maps included, without it.
+- **Asset names** follow [`UnrealAssets.md`](../../Conventions/UnrealAssets.md) in DevConventions: Epic's prefixes (`SM_`, `M_`, `MI_`, `T_` and so on) and no `Drs` in the name, since the plugin's mount point already names its owner. Name new assets, maps included, without it.
 - **Layout:**
   - `Materials/` holds the masters, and one folder per shared material, named for the surface (`Materials/WoodFineBrown/` holds `MI_WoodFineBrown` and its `T_WoodFineBrown_D`, `_N` and `_ARM`). A shared material tiles, so any prop can use it.
   - `Props/<Group>/<Object>/` holds the object's mesh, plus any material and textures made for that object's own UVs, named for the object (`Props/Tables/WoodenTable/` holds `MI_WoodenTable`). The groups are `Plants`, `Tables`, `Environment` (the room shell and its fittings, such as skirting and doors), `Decor` (wall art and ornaments) `Interactive` (things a test reacts to, such as `Interactive/Orb/`, the spheres that act on the hands, and `Interactive/Shapes/`, the pieces the hands push in the Collision showroom) and `MixedReality` (passthrough tests, such as `MixedReality/PassthroughWindow/`, a plane with DrsCommonAssets' `M_Passthrough` that requests passthrough at BeginPlay). `Decor/Artwork/` holds the images hung in frames and on panels, each as `MI_<Image>` and `T_<Image>_D`. A new kind of prop needs a new group, so ask first.
@@ -26,4 +26,4 @@ DrsXrTestContent is a content-only UE 5.8 plugin holding DrsXrFramework's test a
 
 ## Git
 
-Follow the shared git workflow, [`GitWorkflow.md`](../../Docs/Conventions/GitWorkflow.md) in DevConventions, through the host's `Docs/Conventions` submodule. In short: Conventional Commits with no scope, squash merges, and the host's pointer moves only after a PR merges.
+Follow the shared git workflow, [`GitWorkflow.md`](../../Conventions/GitWorkflow.md) in DevConventions, through the host's `Conventions` submodule. In short: Conventional Commits with no scope, squash merges, and the host's pointer moves only after a PR merges.
